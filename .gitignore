@@ -1,0 +1,125 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  ReasonFlow — .gitignore
+#  Azure AI Foundry + Node.js + React + Vite
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+# NEVER commit these — they contain your Azure API keys
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+server/.env
+client/.env
+
+# Keep the example file so others know what to fill in
+!.env.example
+!server/.env.example
+
+# ── Azure Credentials ─────────────────────────────────────────────────────────
+# Azure CLI session files
+.azure/
+azureauth.json
+
+# Azure Functions local settings (if added later)
+local.settings.json
+
+# DefaultAzureCredential token cache
+.token_cache/
+msal_token_cache.json
+
+# ── Node.js ───────────────────────────────────────────────────────────────────
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# npm / yarn / pnpm lockfiles — keep package-lock.json, ignore others
+yarn.lock
+pnpm-lock.yaml
+.pnp
+.pnp.js
+
+# npm debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# ── Vite / React Build ────────────────────────────────────────────────────────
+client/dist/
+client/dist-ssr/
+client/.vite/
+
+# Vite temp files
+*.local
+
+# ── Server Build ──────────────────────────────────────────────────────────────
+server/dist/
+server/build/
+
+# ── OS Files ─────────────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ── IDE & Editor ──────────────────────────────────────────────────────────────
+# VS Code — keep shared workspace settings, ignore personal ones
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+Session.vim
+.netrwhist
+
+# Sublime Text
+*.sublime-workspace
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+server/logs/
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+*.lcov
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+# Compressed files (don't commit zip exports)
+*.zip
+*.tar.gz
+*.tgz
+
+# TypeScript build info (if you migrate to TS later)
+*.tsbuildinfo
+
+# Temporary files
+tmp/
+temp/
+.tmp/
